@@ -3,7 +3,7 @@
 > 天蓝色极简风格的历史剪贴板 — 记录你所有的复制内容，文字和图片一个不落。
 
 <p align="center">
-  <img src="assets/icon.png" alt="BlueClip" width="128" />
+  <img src="assets/icon.ico" alt="BlueClip" width="128" />
 </p>
 
 <p align="center">
