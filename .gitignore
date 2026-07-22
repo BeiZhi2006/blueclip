@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+release/
+*.exe
+
+# Assets (auto-generated)
+assets/icon.png
+assets/tray-icon.png
+assets/installer-sidebar.png
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.npmrc
+
